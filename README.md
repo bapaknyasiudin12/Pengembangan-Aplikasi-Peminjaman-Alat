@@ -1,76 +1,132 @@
-### 🎶 Pengenalan
-Aplikasi Peminjaman Kebersihan Sekolah yang saya kembangkan dengan meggunakan Bootstrap, Font Awesome dan Jquery
-	
-### 🔍 Fitur apakah yang tersedia?
-* Login
-* Register
-* Data User, Alat, Kategori, Peminjaman, Pengembalian (Create, Read, Update, Delete)
-* Log Aktifitas
-* Cetak Laporan ALL DATA
-* Menetujui Peminjaman
-* Memantau Pengembalian
-* Melihat Daftar Alat
-* Mengajukan Peminjaman
-* Mengembalikan Pinjaman
-* Logout
+# 🧹 Aplikasi Peminjaman Kebersihan Sekolah
 
-### 👥 Data Account
-**Admin**
-* Username : admin
-* Password : admin
+![PHP](https://img.shields.io/badge/PHP-8.2%2B-blue)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-purple)
+![jQuery](https://img.shields.io/badge/jQuery-Latest-green)
+![Status](https://img.shields.io/badge/Status-Development-success)
 
-**Petugas**
-* Username : petugas
-* Password : petugas
+---
 
-**Peminjam**
-* Username : 
-* Password : 
-* Data Peminjam tidak saya sediakan secara default, dikarenakan setiap peminjam wajib mendaftarkan diri terlebih dahulu sebelum melakukan peminjaman.
+## 🎶 Pengenalan
 
-Note: Seluruh password dihash menggunakan md5()
+**Aplikasi Peminjaman Kebersihan Sekolah** adalah sistem berbasis web yang digunakan untuk mengelola proses peminjaman alat kebersihan di lingkungan sekolah. Aplikasi ini dibangun menggunakan **PHP**, **Bootstrap**, **Font Awesome**, dan **jQuery** agar tampil modern, ringan, dan mudah digunakan.
 
-### 📝 Persyaratan Penggunaan
-* Versi PHP 8.2 atau lebih baru.
-* Web Browser ( Brave, Chrome, Firefox, Safari, Opera, & Edge )
-* Text Editor ( Visual Studio Code, Notepad++, dan sebagainya )
-* Internet ( SANGAT DI SARANKAN!!! )
-* XAMPP ( Untuk Menjalankan server lokal (Apache) dan database (Mysql/MariaDB) )
+Aplikasi ini membantu petugas dan siswa dalam melakukan pencatatan peminjaman, pengembalian, serta pembuatan laporan secara otomatis.
 
-### 💡 Cara Instalasi 
-* Download atau clone ke Komputer kalian.
-* Buat Folder dengan nama "pinjam_barang_main" dan ekstrak ke folder tersebut.
-* Pastikan folder "pinjam_barang_main" berada dalam C:\xampp\htdocs (Windows), /Applications/XAMPP/htdocs (macOS), /opt/lampp/htdocs (Linux).
-* Buat database baru dengan nama "db_pinjam_barang" atau jika mengganti nama database sesuaikan pada file koneksi.php.
-* Upload dump database yag berada di folder Database dengan nama file "db_pinjam_barang.sql" ke Database MYSql.
-* Jalankan [localhost](http://localhost/pinjam_barang_main) di web browser ( Brave, Chrome, Firefox, Safari, Opera, & Edge ).
+---
 
-### ☕ Referensi
+## ✨ Fitur Utama
+
+* 🔐 Login & Register
+* 👥 Manajemen User
+* 🧹 Manajemen Alat
+* 🗂️ Manajemen Kategori
+* 📦 Peminjaman & Pengembalian
+* 📝 Log Aktivitas
+* 🖨️ Cetak Laporan Semua Data
+* ✅ Menyetujui Peminjaman
+* 🔎 Monitoring Pengembalian
+* 📋 Melihat Daftar Alat
+* ✍️ Mengajukan Peminjaman
+* 🔄 Mengembalikan Pinjaman
+* 🚪 Logout
+
+Semua fitur mendukung operasi **CRUD (Create, Read, Update, Delete)**.
+
+---
+
+## 👥 Data Account Default
+
+### 🔑 Admin
+
+* **Username:** admin
+* **Password:** admin
+
+### 🔑 Petugas
+
+* **Username:** petugas
+* **Password:** petugas
+
+### 🔑 Peminjam
+
+Data peminjam tidak disediakan secara default. Setiap peminjam wajib melakukan **registrasi terlebih dahulu** sebelum mengajukan peminjaman.
+
+> ⚠️ Semua password menggunakan hash `md5()`.
+
+---
+
+## 🛠️ Persyaratan Sistem
+
+* PHP **8.2+**
+* Web Browser (Chrome, Brave, Firefox, Edge, Safari, Opera)
+* Text Editor (VS Code, Notepad++, dll)
+* XAMPP (Apache & MySQL / MariaDB)
+* Koneksi Internet (Disarankan)
+
+---
+
+## 🚀 Cara Instalasi
+
+1. Download atau clone repository ini.
+2. Buat folder bernama `pinjam_barang_main`.
+3. Letakkan folder di:
+
+   ```
+   C:/xampp/htdocs/
+   ```
+4. Buat database dengan nama:
+
+   ```
+   db_pinjam_barang
+   ```
+5. Import file database:
+
+   ```
+   Database/db_pinjam_barang.sql
+   ```
+6. Sesuaikan konfigurasi di file `koneksi.php` jika perlu.
+7. Jalankan aplikasi melalui browser:
+
+   ```
+   http://localhost/pinjam_barang_main
+   ```
+
+---
+
+## ☕ Referensi
+
 * [Bootstrap](https://getbootstrap.com)
-* [Jquery](https://jqueryui.com/)
-* [Font Awsome](https://fontawesome.com/)
+* [jQuery](https://jqueryui.com/)
+* [Font Awesome](https://fontawesome.com)
 
-### 📜 ToDo List
-- [x] Login
-- [x] Register
-- [x] Logout
-- [x] Privillages
-- [x] CRUD
-- [x] Print Laporan
-- [x] Dokumentasi Penggunaan
+---
+
+## 📝 Rekap Fitur Aplikasi
+
+* [x] Login
+* [x] Register
+* [x] Logout
+* [x] Privileges
+* [x] CRUD
+* [x] Print Laporan
+* [x] Dokumentasi
 
 ---
 
 ## 📄 License & Copyright
 
-Copyright © 2026  
-**arsyaandyou**
+Copyright © 2026
+**Arsyaandyou**
 
 Permission is hereby granted to use this project for educational and non-commercial purposes.
 
-You may modify and distribute this project with credit to the original author.  
+You may modify and distribute this project with credit to the original author.
 Commercial use is strictly prohibited without written permission from the author.
 
-If you use this project, please includeα
+If you use this project, please include:
 
 > Developed by arsyaandyou.id — Aplikasi Peminjaman Kebersihan Sekolah
+
+---
+
+✨ Terima kasih sudah menggunakan Aplikasi Peminjaman Kebersihan Sekolah. Semoga bermanfaat dan membantu proses administrasi di sekolah Anda.
