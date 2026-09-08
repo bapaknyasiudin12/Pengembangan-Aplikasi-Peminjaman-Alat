@@ -116,7 +116,7 @@ Data peminjam tidak disediakan secara default. Setiap peminjam wajib melakukan *
 ## 📄 License & Copyright
 
 Copyright © 2026
-**Arsyaandyou**
+**BAPAKNYASIUDIN12**
 
 Permission is hereby granted to use this project for educational and non-commercial purposes.
 
@@ -125,7 +125,7 @@ Commercial use is strictly prohibited without written permission from the author
 
 If you use this project, please include:
 
-> Developed by arsyaandyou.id — Aplikasi Peminjaman Kebersihan Sekolah
+> Developed by udindev.id — Aplikasi Peminjaman Kebersihan Sekolah
 
 ---
 
