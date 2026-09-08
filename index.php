@@ -230,7 +230,7 @@ trace_event("RUN QUERY tbl_barang join kategori");
 				<hr class="bg-white">
 				<div class="text-center">
 					&copy;
-					<?php echo date("Y"); ?> thisarsyaandyou. All rights reserved.
+					<?php echo date("Y"); ?> bapaknyasiudin12. All rights reserved.
 				</div>
 			</div>
 		</div>
