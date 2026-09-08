@@ -63,6 +63,8 @@ Data peminjam tidak disediakan secara default. Setiap peminjam wajib melakukan *
 * XAMPP (Apache & MySQL / MariaDB)
 * Koneksi Internet (Disarankan)
 
+📝 Catatan: Database program ini sudah pernah di coba dan di jalankan memakai MariaDB maupun MySQL GPL tanpa ada kendala.
+
 ---
 
 ## 🚀 Cara Instalasi
